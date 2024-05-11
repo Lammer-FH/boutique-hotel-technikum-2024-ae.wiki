@@ -1,4 +1,4 @@
-# Kontext und Einordnung# 
+# Kontext und Einordnung
 
 Liebes Team,
 Ich bin begeistert, euch mitteilen zu können, dass unser kleines Softwareunternehmen
@@ -24,3 +24,14 @@ uns gemeinsam an diesem Projekt arbeiten und eine großartige Buchungsapp für d
 Boutique-Hotel Technikum erstellen!
 Beste Grüße,
 euer Projektleiter
+
+## Technische Anforderungen
+* Die Buchungsapp wird unter Verwendung von Vue.js (Version 3) entwickelt und soll
+* mithilfe des Frameworks Ionic schnell umgesetzt werden.
+* Für API-Calls wird die Bibliothek Axios verwendet und das State-Handling wird
+* mithilfe von Pinia realisiert.
+* Die Anwendung wird hauptsächlich für mobile Endgeräte entwickelt, soll aber auch
+* auf Desktops bedienbar sein.
+* Für das Backend steht es den Teams frei, entweder Spring Boot (Version >= 2.4)
+* oder PHP Laravel (Version >= 8) zu verwenden.
+* Als Datenbank wird eine MySQL-Datenbank eingesetzt.
