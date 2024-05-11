@@ -1,5 +1,4 @@
-# Projekt: Hotel Buchungsoberfläche
-## Kontext und Einordnung
+# Kontext und Einordnung
 
 Liebes Team,
 Ich bin begeistert, euch mitteilen zu können, dass unser kleines Softwareunternehmen
@@ -26,7 +25,7 @@ Boutique-Hotel Technikum erstellen!
 Beste Grüße,
 euer Projektleiter
 
-### Technische Anforderungen
+## Technische Anforderungen
 * Die Buchungsapp wird unter Verwendung von Vue.js (Version 3) entwickelt und soll
 * mithilfe des Frameworks Ionic schnell umgesetzt werden.
 * Für API-Calls wird die Bibliothek Axios verwendet und das State-Handling wird
