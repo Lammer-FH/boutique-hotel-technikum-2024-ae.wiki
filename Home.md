@@ -35,3 +35,28 @@ euer Projektleiter
 * Für das Backend steht es den Teams frei, entweder Spring Boot (Version >= 2.4)
 * oder PHP Laravel (Version >= 8) zu verwenden.
 * Als Datenbank wird eine MySQL-Datenbank eingesetzt.
+
+# User Stories
+## U1: Hotelwebsite
+_Als Gast möchte ich in Form einer Website das Hotel präsentiert bekommen um mich darüber zu informieren._
+
+**Details**
+Die Single Page Application enthält neben den Funktionen zur Buchung und Verwaltung
+auch statische Seiten, die den Besucher einerseits einladen das Hotel genauer
+anzusehen und andererseits solche Informationen bereitstellen, dass der Besucher weiß,
+was ihn vor, während und nach erfolgreicher Buchung erwartet.
+
+**Recommended Approach**
+* Definieren Sie, welche Informationen für die Präsentation des Hotels bereitgestellt
+* werden müssen
+* Aufbereiten der Infos, Recherche und bereitstellen von Bildern
+* Erstellen sie für jede Page eine Komponente
+
+**Definition of Done**
+> die HTML Templates für die statischen Pages (zumindest Landingpage,
+> Impressum, About) wurden erstellt
+> Texte und Inhalte wurden aufbereitet und eingepflegt
+>  die einzelnen Seiten können aufgerufen und im Browser korrekt angezeigt werden
+>  die Inhalte sind sowohl auf einem Smartphone, als auch auf einem Desktop Gerät
+> gut angeordnet und lesbar
+
